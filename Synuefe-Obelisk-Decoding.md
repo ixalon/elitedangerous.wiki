@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/o
 * It includes 96 unique states (state=0 to 95)
 * Each state may be displayed on 1 to 10 consecutive frames
   * The 2nd state (state=1) is displayed on the most frames (10)
-* Once a state has been displayed, it is not used again in the same loop
+* Once a state has been displayed, it is not shown again in the same loop
 
 ## JSON format
 
