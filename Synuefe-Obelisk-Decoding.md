@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/o
 * 238 frames are almost exactly 4 seconds at 60fps.
 * Each frame has the boolean state of each of the 108 triangles (36 x 3), true for lit, false for unlit
 * It includes 96 unique states (state=0 to 95)
-* Each state may be displayed on 1 to 10 consecutive frames (i.e. (1/60th to 1/6th of a second) 
+* Each state may be displayed on 1 to 10 consecutive frames (i.e. 1/60th to 1/6th of a second) 
   * The 2nd state (state=1) is displayed on the most frames (10)
 * Once a state has been displayed, it is not shown again in the same loop
 * The loop in the JSON begins at an arbitrary state (state=0) - it may not be the first state required to decode the message
