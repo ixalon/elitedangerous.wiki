@@ -41,3 +41,13 @@ The `triangle` arrays are ordered top-left to bottom-right, i.e. the indicies of
       32          33
         34      35 
 ```
+
+## Validation Images
+
+The extracted data has been used to overlay the lit (red) and unlit (black) states over the original video frames. This can be used to validate that the data is correct.
+
+These frames are available at:
+https://github.com/ixalon/elitedangerous/tree/master/synuefe-obelisk/validation-images
+
+## Credits
+* Big thanks to [CMDR Ozric](https://forums.frontier.co.uk/member.php/8418-Ozric) for the video I processed to extract this information.
