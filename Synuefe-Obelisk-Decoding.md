@@ -3,7 +3,7 @@
 Please download the JSON from this project's github repository:
 https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/obelisk.json
 
-* The JSON encodes 138 frames that make up a single loop
+* The JSON encodes 238 frames that make up a single loop
 * Each frame has the boolean state of each of the 108 triangles (36 x 3), true for lit, false for unlit
 * It includes 96 unique states (state=0 to 95)
 * Each state may be displayed on 1 to 10 consecutive frames
