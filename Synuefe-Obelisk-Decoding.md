@@ -3,11 +3,12 @@
 Please download the JSON from this project's github repository:
 https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/obelisk.json
 
-* The JSON encodes 238 frames that make up a single loop
+* The source video was 13 seconds long at 60fps, from this 771 frames were extracted. 
+* The JSON encodes 238 frames that make up a single loop.
+* 238 frames are almost exactly 4 seconds at 60fps.
 * Each frame has the boolean state of each of the 108 triangles (36 x 3), true for lit, false for unlit
 * It includes 96 unique states (state=0 to 95)
-* Each state may be displayed on 1 to 10 consecutive frames
-  * The number of frames should not be used in any further decoding - this is dependant on the source video frame rate. Relative durations of each state may however be of significance
+* Each state may be displayed on 1 to 10 consecutive frames (i.e. (1/60th to 1/6th of a second) 
   * The 2nd state (state=1) is displayed on the most frames (10)
 * Once a state has been displayed, it is not shown again in the same loop
 
