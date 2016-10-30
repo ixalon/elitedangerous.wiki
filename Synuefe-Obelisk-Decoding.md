@@ -66,6 +66,22 @@ The extracted data has been used to overlay the lit (red) and unlit (black) stat
 These frames are available at:
 https://github.com/ixalon/elitedangerous/tree/master/synuefe-obelisk/validation-images
 
+## Example
+
+```javascript
+{
+	"frame": 0,
+	"triangles": {
+		"top": [false, true, true, false, true, true, true, false, false, true, false, true, true, false, false, false, true, false, false, false, false, true, true, false, false, true, false, true, false, true, true, false, true, true, true, false],
+		"middle": [true, true, true, true, true, false, true, true, true, false, true, true, true, false, false, false, false, false, false, true, true, false, false, false, true, false, true, false, false, false, false, true, true, false, false, true],
+		"bottom": [true, false, false, false, false, true, false, false, false, true, true, false, true, false, false, false, true, false, false, true, true, false, false, false, false, true, true, false, false, true, true, false, true, true, true, false]
+	},
+	"hash": "d76f2a3f09875e1e22f5139b1f40c62567569653",
+	"state": 0
+}
+```
+![Frame 0](https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/validation-images/0000.png)
+
 ## Credits
 * Big thanks to [CMDR Ozric](https://forums.frontier.co.uk/member.php/8418-Ozric) for the video I processed to extract this information.
 * CMDR xdeath for finding Synuefe xr-h d11-102, Planet 1 B so quickly
