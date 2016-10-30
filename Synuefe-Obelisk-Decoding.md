@@ -7,6 +7,7 @@ https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/o
 * Each frame has the boolean state of each of the 108 triangles (36 x 3), true for lit, false for unlit
 * It includes 96 unique states (state=0 to 95)
 * Each state may be displayed on 1 to 10 consecutive frames
+  * The number of frames should not be used in any further decoding - this is dependant on the source video frame rate. Relative durations of each state may however be of significance
   * The 2nd state (state=1) is displayed on the most frames (10)
 * Once a state has been displayed, it is not shown again in the same loop
 
