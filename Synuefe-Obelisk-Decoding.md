@@ -27,7 +27,7 @@ The JSON for each frame is as follows:
 }
 ```
 
-The `triangle` arrays are ordered top-left to bottom-right, i.e. the indicies of the top/middle/bottom set of triangles are:
+The `triangle` arrays are ordered top to bottom, inside to outside, left to right, i.e. the indicies of the top/middle/bottom set of triangles are:
 ```
          0      1
        2          3
