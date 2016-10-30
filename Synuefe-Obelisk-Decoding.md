@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/ixalon/elitedangerous/master/synuefe-obelisk/o
   * The 2nd state (state=1) is displayed on the most frames (10)
 * Once a state has been displayed, it is not shown again in the same loop
 * The loop in the JSON begins at an arbitrary state (state=0) - it may not be the first state required to decode the message
+* A HTML5 animated rendering of the sequence: https://ixalon.github.io/elitedangerous/
 * Some basic frequency analysis: http://imgur.com/a/xnDBR
 
 ## JSON format
