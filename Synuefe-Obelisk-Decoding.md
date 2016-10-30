@@ -42,6 +42,23 @@ The `triangle` arrays are ordered top-left to bottom-right, i.e. the indicies of
         34      35 
 ```
 
+This may appear a strange order, but it is the easiest to iterate over to calculate positions when rendering:
+
+```javascript
+var countPerRow = [1,1,2,2,2,2,2,2,2,1,1];
+function coords(left, top, columnWidth, rowHeight, gap) {
+        var output = [];
+        for(var i in countPerRow) {
+                var offset = i % 2;
+                for(var x = 0; x < countPerRow[i] * 2; x+=2) {
+                        output.push({x: left + (3 - (x + offset)) * columnWidth, y: top + i * rowHeight, pos: "left"});
+                        output.push({x: gap + left + (columnWidth * 4) + (x + offset) * columnWidth, y: top + i * rowHeight, pos: "right"});
+                }
+        }
+        return output;
+}
+```
+
 ## Validation Images
 
 The extracted data has been used to overlay the lit (red) and unlit (black) states over the original video frames. This can be used to validate that the data is correct.
