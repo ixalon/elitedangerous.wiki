@@ -51,3 +51,5 @@ https://github.com/ixalon/elitedangerous/tree/master/synuefe-obelisk/validation-
 
 ## Credits
 * Big thanks to [CMDR Ozric](https://forums.frontier.co.uk/member.php/8418-Ozric) for the video I processed to extract this information.
+* CMDR xdeath for finding Synuefe xr-h d11-102, Planet 1 B so quickly
+* Everyone else on the [Canonn thread](https://forums.frontier.co.uk/showthread.php/300054-Alien-archeology-and-other-mysteries-Thread-9-The-Canonn) for leaving no stone/artefact/relic/etc unturned/untraded/unshotat.
