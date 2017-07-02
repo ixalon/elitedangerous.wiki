@@ -17,15 +17,15 @@ Using a polynomial (3) best fit on a scatter graph of occurrences by distance fr
 
 ## Results:
 
-Classified 28,488 stars
+Classified ~28,500 stars
 
-* Blue: 14,124
-* Yellow: 14,364
+* Blue: ~14,100
+* Yellow: ~14,400
 
-Extrapolated total: 57,000 stars
+Extrapolated total: ~57,000 stars
 
-* Blue: 28,248
-* Yellow: 28,728
+* Blue: ~28,200
+* Yellow: ~28,800
 
 ## Conclusion:
 If the number of yellow or blue stars in the map signify the extent of a Thargoid/Unknown presence, and they prove to be a threat - we're fucked.
