@@ -4,7 +4,7 @@ Take two videos using camera suite. One from floor facing upwards and one from U
 
 Process levels in frame to remove most unnecessary detail (we only care about pixels that are the colours shown in the map). Use AsPyLib to detect starfield in each frame.
 
-Process data to detect new stars coming into each frame – build up two databases of every star (XY position for the outward image, XZ for the upwards image). Where not ambiguous a star an XYZ value, where ambiguous use relative velocity to provide relative Z depth.
+Process data to detect new stars coming into each frame – build up two databases of every star (XY position for the outward image, XZ for the upwards image). Where not ambiguous a star an XYZ value, where ambiguous use relative velocity to provide relative Z depth. Discard any stars that remain ambiguous.
 
 Use the pixel colour to classify yellow or white.
 
