@@ -6,7 +6,7 @@ Process levels in frame to remove most unnecessary detail (we only care about pi
 
 Process data to detect new stars coming into each frame – build up two databases of every star (XY position for the outward image, XZ for the upwards image). Where not ambiguous assign a star an XYZ value, where ambiguous use relative velocity to provide relative Z depth. Discard any stars that remain ambiguous.
 
-Use the pixel colour to classify yellow or blue (based on the pulsating colour around each star).
+Use the pixel colour to classify yellow or white.
 
 ## Limitations:
 
@@ -19,14 +19,14 @@ Using a polynomial (3) best fit on a scatter graph of occurrences by distance fr
 
 Classified ~28,500 stars
 
-* Blue: ~14,100
+* White: ~14,100
 * Yellow: ~14,400
 
 Extrapolated total: ~57,000 stars
 
-* Blue: ~28,200
+* White: ~28,200
 * Yellow: ~28,800
 
 ## Conclusion:
-If the number of yellow or blue stars in the map signify the extent of a Thargoid/Unknown presence, and they prove to be a threat - we're fucked.
+If the number of yellow or white stars in the map signify the extent of a Thargoid/Unknown presence, and they prove to be a threat - we're fucked.
 
