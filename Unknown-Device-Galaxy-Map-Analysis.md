@@ -17,6 +17,8 @@ Using a polynomial (3) best fit on a scatter graph of occurrences by distance fr
 
 ## Results:
 
+A WebGL representation of the detected stars can be found at: https://ixalon.github.io/elitedangerous/unknown-device-galaxy/
+
 Classified ~28,500 stars
 
 * White: ~14,100
