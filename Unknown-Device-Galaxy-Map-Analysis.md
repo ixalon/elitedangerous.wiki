@@ -10,10 +10,10 @@ Use the pixel colour to classify yellow or white.
 
 ## Limitations:
 
-* Due to framing and obstructions, there are missing many stars near the centre of the Unknown Device and some that are far away.
+* Due to framing and obstructions, there are many missing stars near the centre of the Unknown Device and some missing that are far from the centre.
 * Many stars are so close together that it’s hard to distinguish between them – this is especially the case near the centre of the galaxy.
 
-Using a polynomial (3) best fit on a scatter graph of occurrences by distance from galactic center, we can estimate that we have rough positions and classifications for around 50% of the total mapped stars.
+Using a polynomial (3) best fit on a scatter graph of occurrences by distance from galactic centre, we can estimate that we have rough positions and classifications for around 50% of the total mapped stars.
 
 ## Results:
 
